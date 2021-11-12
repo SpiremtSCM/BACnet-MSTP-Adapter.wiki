@@ -1,0 +1,1 @@
+**BACnet MSTP Adapter** is an output module for flow meters, heat meters and water meters. It accept RS485 as input by default (TTL also available with modification). It takes 12-24VDC external power. 
